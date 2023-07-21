@@ -1,4 +1,3 @@
-## Git materials
 
 - https://gist.github.com/chalasr/fd195d83a0a01e4291a8
 - https://githowto.com/uk
