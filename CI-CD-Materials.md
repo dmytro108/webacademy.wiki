@@ -1,5 +1,3 @@
-## CI/CD Materials
-
 ### Theory
 - https://humanitec.com/blog/continuous-integration-vs-continuous-delivery-vs-continuous-deployment
 - https://www.webtips.dev/ci-vs-cd
